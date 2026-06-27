@@ -1,0 +1,33 @@
+{
+    "ignore": [
+        "src/components/shadcn/**",
+        "prettier.config.mjs",
+        "src/stores/users.ts",
+        "src/types/article/cloudinaryApiCall.tsx",
+        "src/types/environment.ts",
+        "src/types/article/categories.ts",
+        "src/types/article/index.ts",
+        "src/types/transaction/index.ts",
+        "src/types/instantMessage/index.ts",
+        "src/types/user/index.ts",
+        "src/utils/apiCalls/article/index.ts",
+        "src/utils/apiCalls/instantMessage/index.ts",
+        "src/utils/apiCalls/transaction/index.ts",
+        "src/utils/axiosInstances.tsx",
+        "src/stores/user.ts",
+        "src/utils/axiosInstances/instantMessage.tsx",
+        "src/utils/axiosInstances/transaction.tsx",
+        "src/components/messages/**",
+        "src/components/WelcomeMsg/index.tsx"
+    ],
+    "ignoreDependencies": [
+        "postcss",
+        "postcss-load-config",
+        "@testing-library/react",
+        "@testing-library/user-event",
+        "jest-environment-jsdom",
+        "@typescript-eslint/type-utils",
+        "@typescript-eslint/utils",
+        "i"
+    ]
+}
